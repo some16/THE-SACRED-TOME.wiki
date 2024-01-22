@@ -1,14 +1,14 @@
 Welcome to the THE-SACRED-TOME wiki!
 # Outline  
-Technical  
-&nbsp;Code  
-&nbsp;Cad  
-&nbsp;Printer  
-&nbsp;Github  
+## Technical  
+Code  
+Cad  
+Printer  
+Github  
 Wiring  
 Different company parts  
 Check the helpful links section on discord  
-Management  
+## Management  
 Teams  
 Good complicated ideas  
 Bad complicated ideas  
@@ -23,8 +23,8 @@ Procederes
 Contact info  
 Don't try anything new  
 History is doomed to repeat itself  
-People  
-	Team problems  
-	Social Problems  
-	People are dumb? (much of the time)  
-             Slackers  
+## People  
+Team problems  
+Social Problems  
+People are dumb? (much of the time)  
+Slackers  
