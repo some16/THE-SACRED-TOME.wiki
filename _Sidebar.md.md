@@ -1,5 +1,4 @@
 - [[Home|Home]]
 - [[Wiki Planning|Wiki Planning]]
-- Technical
-  - [[Home|Technical]]
+- [[Technical|Technical]]
   - [[3D Printing|3D Printing]]
